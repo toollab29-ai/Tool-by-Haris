@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>24 SKY ALERT Studio - Weather Shorts Maker</title>
+    <meta name="description" content="Weather Shorts template video maker for 24 SKY ALERT with customizable DID YOU KNOW? panel, channel branding, formatted bullets, and 9:16 export." />
+    <meta property="og:title" content="24 SKY ALERT Studio - Weather Shorts Maker" />
+    <meta property="og:description" content="Weather Shorts template video maker for 24 SKY ALERT with customizable DID YOU KNOW? panel, channel branding, formatted bullets, and 9:16 export." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e11d48'/%3E%3Cpath d='M24 20l22 12-22 12V20z' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script>
+      // Fix for environments/extensions attempting to override window.fetch when it only has a getter
+      (function () {
+        try {
+          var rawFetch = window.fetch;
+          var _fetch = rawFetch
+            ? function () {
+                return rawFetch.apply(window, arguments);
+              }
+            : undefined;
+
+          Object.defineProperty(window, 'fetch', {
+            get: function () {
+              return _fetch;
+            },
+            set: function (newFetch) {
+              _fetch = newFetch;
+            },
+            configurable: true,
+            enumerable: true,
+          });
+        } catch (e) {
+          // Fallback if environment restricts property definition
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CSo9aQ-B.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJ3_tj1W.css">
+  </head>
+  <body style="background-color:#0a0a0a;color:#f5f5f5;margin:0;">
+    <div id="root"></div>
+    <script>
+      (function () {
+        function showBootError(reason) {
+          if (window.__APP_MOUNTED__) return;
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,-apple-system,sans-serif;background:#0a0a0a;color:#f5f5f5;">' +
+              '<div style="max-width:460px;width:100%;background:#171717;border:1px solid #262626;border-radius:12px;padding:24px;text-align:center;">' +
+                '<h2 style="margin:0 0 8px;font-size:16px;color:#fb7185;">Failed to load application</h2>' +
+                '<p style="margin:0 0 16px;font-size:13px;color:#a3a3a3;line-height:1.5;">' +
+                  String(reason || 'Please ensure GitHub Pages is deploying the built dist output (gh-pages branch or GitHub Actions).') +
+                '</p>' +
+                '<button onclick="window.location.reload()" style="padding:8px 16px;background:#e11d48;color:#fff;border:0;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;">Reload</button>' +
+              '</div>' +
+            '</div>';
+        }
+        window.addEventListener('error', function (ev) {
+          if (!window.__APP_MOUNTED__) {
+            var target = ev && ev.target;
+            if (target && (target.tagName === 'SCRIPT' || target.tagName === 'LINK')) {
+              showBootError('Asset failed to load: ' + (target.src || target.href || 'unknown'));
+            } else if (ev && ev.message) {
+              showBootError(ev.message);
+            }
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function (ev) {
+          if (!window.__APP_MOUNTED__ && ev && ev.reason) {
+            showBootError(ev.reason.message || ev.reason);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+
