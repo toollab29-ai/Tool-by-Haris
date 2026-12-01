@@ -65,7 +65,14 @@
           if (!window.__APP_MOUNTED__) {
             var target = ev && ev.target;
             if (target && (target.tagName === 'SCRIPT' || target.tagName === 'LINK')) {
-              showBootError('Asset failed to load: ' + (target.src || target.href || 'unknown'));
+              var assetUrl = target.src || target.href || 'unknown';
+              if (assetUrl.indexOf('/src/main.tsx') !== -1) {
+                showBootError(
+                  'GitHub Pages is serving the unbuilt "main" branch instead of the built app. Open Repo Settings -> Pages and set Source to "GitHub Actions" (or Branch: "gh-pages").'
+                );
+              } else {
+                showBootError('Asset failed to load: ' + assetUrl);
+              }
             } else if (ev && ev.message) {
               showBootError(ev.message);
             }
